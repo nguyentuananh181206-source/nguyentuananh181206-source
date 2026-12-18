@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Nguyen Tuan Anh 👋
 
-<!--
-**nguyentuananh181206-source/nguyentuananh181206-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science | AI & Machine Learning Enthusiast**
 
-Here are some ideas to get you started:
+I'm passionate about Artificial Intelligence, Machine Learning, and Software Development. I enjoy exploring new technologies, building practical projects, and continuously expanding my knowledge in Computer Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+| Project | Technology | Description |
+|:---|:---|:---|
+| [Sales-Management-System](https://github.com/Tantan1812/Sales-Management-System-) | JavaScript | Sales management application |
+| [chatbotrag](https://github.com/Tantan1812/chatbotrag) | HTML | Chatbot project |
+| [autobookreader](https://github.com/Tantan1812/autobookreader) | Python | Python-based project |
+| [checkout-product-detection](https://github.com/Tantan1812/checkout-product-detection) | Python | Product detection project |
+
+---
+
+## 💻 Technologies & Tools
+
+**Programming Languages**
+- Python
+- C / C++
+- JavaScript
+
+**Areas of Interest**
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Computer Vision
+- Software Development
